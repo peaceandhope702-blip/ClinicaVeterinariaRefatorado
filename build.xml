@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="VetCare_Etapa6" default="default" basedir=".">
+    <description>Builds, tests, and runs the project VetCare_Etapa6.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
